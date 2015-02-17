@@ -20,3 +20,14 @@ Cuando revisas tu email con una conexión POP, los nuevos mensajes se descargan 
 * Copia de seguridad: es aconsejable instalar un sistema de copia de seguridad efectivo en tu equipo por si necesitas recuperar emails perdidos o eliminados.
  
 * Conexión a internet: necesitas conexión a internet para descargar los emails, pero posteriormente podrás ver tus mensajes offline (es decir, sin conexión a internet).
+
+# POP3
+
+POP3 es el protocolo de comunicaciones más extendido para leer correo electrónico y responde a las siglas Post Office Protocol.
+Las cuentas de mail tipo POP3 permiten:
+Descargar toda la información en el disco duro del cliente (el programa de lectura de correo, Outlook, Eudora, etc..), de forma que el servidor no retenga ninguna copia de los mensajes.
+Descargar toda la información en el disco duro del cliente y que el servidor mantenga copia de los mensajes. Esta modalidad permitirá descargar el mail en todos los clientes en los que tengas configurada la misma cuenta.
+
+
+
+
