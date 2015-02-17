@@ -55,3 +55,24 @@ Las carpetas que se hayan creado con IMAP no podrán ser leídas usando POP (la 
 Recomendamos usar SMTP. Este es el protocolo apropiado para recibir correo. Si tiene una línea permanente o un router de marcado bajo demanda, use SMTP. POP3 fue diseñado solo para los clientes de correo electrónico, no para que los servidores de correo recuperasen el correo.
 Sin embargo, en algunos casos podría no tener esta opción y tendría que usar POP3 para descargar su correo.
 Usando POP3 para recibir correo
+
+
+
+# 2-DEFINIR LAS CARACTERÍSTICAS PRINCIPALES DE LOS SERVIDORES DE CORREO MICROSOFT EXCHANGE,EXIM,QMAIL Y SENDMAIL, TENIENDO EN CUENTA LOS SIGUIENTES ASPECTOS:
+# Seguridad
+# Rendimiento
+# Sencillez configuración 
+# Interacción con bases de datos
+# Integración con smtp
+# Documentación disponible 
+# Tamaño comunidad
+
+
+
+
+
+
+
+
+
+
