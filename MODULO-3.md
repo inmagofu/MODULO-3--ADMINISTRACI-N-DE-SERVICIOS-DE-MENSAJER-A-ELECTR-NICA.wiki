@@ -43,6 +43,8 @@ En caso de una avería en el ordenador en el que esté configurado el buzón, o 
 Al no descargarse los correos directamente en el dispositivo que accede al servidor de correo no consume espacio local
 Es posible gestionar carpetas locales y archivos desde el servidor
 Permite la búsqueda de mensajes por medio de palabras claves
+
+
 DESVENTAJAS
 
 No es posible acceder a los correos sin acceso a internet
