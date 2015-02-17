@@ -1,6 +1,8 @@
 
 # 1--Diferencia entre SMTP Y POP,POP3, IMAP características de cada uno, ventajas y desventajas,enlaces a páginas o videiosde interes. 
 
+# DEFINICIÓN
+
 # SMTP
 
 Es el protocolo estándar de Internet para el intercambio de correo electrónico y responde a las siglas de Protocolo Simple de Transmisión de Correo (Simple Mail Transfer Protocol).
@@ -27,6 +29,7 @@ POP3 es el protocolo de comunicaciones más extendido para leer correo electrón
 Las cuentas de mail tipo POP3 permiten:
 Descargar toda la información en el disco duro del cliente (el programa de lectura de correo, Outlook, Eudora, etc..), de forma que el servidor no retenga ninguna copia de los mensajes.
 Descargar toda la información en el disco duro del cliente y que el servidor mantenga copia de los mensajes. Esta modalidad permitirá descargar el mail en todos los clientes en los que tengas configurada la misma cuenta.
+Los servidores POP3 (Protocolo de oficina de correos 3) retienen los mensajes de correo electrónico entrantes hasta que el usuario compruebe su correo y entonces los transfieren al equipo. POP3 es el tipo de cuenta más habitual para el correo electrónico personal. Normalmente, los mensajes se eliminan del servidor después de comprobar el correo.
 
 
 
