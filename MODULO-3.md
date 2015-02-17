@@ -51,3 +51,7 @@ No es posible acceder a los correos sin acceso a internet
 En caso de hacer un uso intensivo del servicio de correo, es necesaria una gran cantidad de espacio de almacenamiento en el servidor
 Las carpetas que se hayan creado con IMAP no podrán ser leídas usando POP (la única excepción es la carpeta de la Bandeja de entrada)
 
+
+Recomendamos usar SMTP. Este es el protocolo apropiado para recibir correo. Si tiene una línea permanente o un router de marcado bajo demanda, use SMTP. POP3 fue diseñado solo para los clientes de correo electrónico, no para que los servidores de correo recuperasen el correo.
+Sin embargo, en algunos casos podría no tener esta opción y tendría que usar POP3 para descargar su correo.
+Usando POP3 para recibir correo
