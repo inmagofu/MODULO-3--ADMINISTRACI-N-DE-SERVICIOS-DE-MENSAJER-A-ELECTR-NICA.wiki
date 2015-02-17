@@ -33,7 +33,7 @@ Los servidores POP3 (Protocolo de oficina de correos 3) retienen los mensajes de
 
 # DIFERENCIAS VENTAJAS Y DESVENTAJAS
 
-IMAP y POP3: Diferencias, ventajas y desventajas
+IMAP y POP3: 
 
 VENTAJAS
 
