@@ -31,6 +31,21 @@ Descargar toda la información en el disco duro del cliente (el programa de lect
 Descargar toda la información en el disco duro del cliente y que el servidor mantenga copia de los mensajes. Esta modalidad permitirá descargar el mail en todos los clientes en los que tengas configurada la misma cuenta.
 Los servidores POP3 (Protocolo de oficina de correos 3) retienen los mensajes de correo electrónico entrantes hasta que el usuario compruebe su correo y entonces los transfieren al equipo. POP3 es el tipo de cuenta más habitual para el correo electrónico personal. Normalmente, los mensajes se eliminan del servidor después de comprobar el correo.
 
+# DIFERENCIAS VENTAJAS Y DESVENTAJAS
 
+IMAP y POP3: Diferencias, ventajas y desventajas
 
+VENTAJAS
+
+Comunicación bidireccional entre el servidor de correo y el cliente de correo electrónico, lo que permite que varios dispositivos trabajen con una misma cuenta viendo los cambios realizados por todos
+Los correos están en todo momento en el servidor, por lo que se puede acceder a ellos desde cualquier lugar, teniendo un dispositivo con acceso a internet
+En caso de una avería en el ordenador en el que esté configurado el buzón, o si por cualquier razón se elimina la cuenta, siempre es posible recuperar los correos
+Al no descargarse los correos directamente en el dispositivo que accede al servidor de correo no consume espacio local
+Es posible gestionar carpetas locales y archivos desde el servidor
+Permite la búsqueda de mensajes por medio de palabras claves
+DESVENTAJAS
+
+No es posible acceder a los correos sin acceso a internet
+En caso de hacer un uso intensivo del servicio de correo, es necesaria una gran cantidad de espacio de almacenamiento en el servidor
+Las carpetas que se hayan creado con IMAP no podrán ser leídas usando POP (la única excepción es la carpeta de la Bandeja de entrada)
 
