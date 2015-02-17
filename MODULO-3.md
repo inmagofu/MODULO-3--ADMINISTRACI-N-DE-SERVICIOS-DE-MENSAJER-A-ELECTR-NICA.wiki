@@ -93,60 +93,7 @@ hotmail
 gmail
 yahoo
 
-Un estudio realizado este mes muestra la clasificación y ranking de los webmails en todo el mundo. Yahoo sigue aún por delante de Outlook y Hotmail.
- 
-Ranking Top 10 de los webmails más utilizados por los particulares:
-
-Webmail	
-Cuota de Mercado
-Yahoo! Mail	
-29%
-OutlookOutlook 2003 y Outlook 2007	
-27%/ 14% / 13%
-Hotmail	
-25%
-Apple Mail	
-4%
-Gmail	
-4%
-Comcast	
-3%
-AOL Mail	
-3%
-Thunderbird	
-2%
-Windows Live Mail (Desktop)	
-2%
-iPhone	
-1%
- 
-Ranking Top 10 de los webmails más utilizados por los profesionales:
-
-Webmail	Cuota de Mercado
-OutlookOutlook 2003 y Outlook 2007	
-36%/ 29% / 7%
-Hotmail	
-33%
-Yahoo! Mail	
-14%
-Gmail	
-6%
-Apple Mail	
-4%
-Windows Live Mail (Desktop)	
-3%
-Thunderbird	
-2.4%
-iPhone	
-1.3%
-Lotus Notes	
-0.2%
-AOL Mail	
-0.1%
-
-Este ranking de Webmail confirma que es muy importante enviar un email de prueba en Yahoo, Hotmail y Outlook antes de enviar una campaña de email marketing, para asegurar que nuestro email se ve correctamente y atraviesa los filtros Anti-spam.
-
-
+http://grabilla.com/05211-eb346c20-7438-4528-88ae-fb0a69d45aac.png
 
 
 
