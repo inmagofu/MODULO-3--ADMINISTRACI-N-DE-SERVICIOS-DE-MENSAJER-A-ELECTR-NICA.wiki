@@ -58,18 +58,34 @@ Usando POP3 para recibir correo
 
 
 
-# 2-DEFINIR LAS CARACTERÍSTICAS PRINCIPALES DE LOS SERVIDORES DE CORREO MICROSOFT EXCHANGE,EXIM,QMAIL Y SENDMAIL, TENIENDO EN CUENTA LOS SIGUIENTES ASPECTOS:
-# Seguridad
-# Rendimiento
-# Sencillez configuración 
-# Interacción con bases de datos
-# Integración con smtp
-# Documentación disponible 
-# Tamaño comunidad
+#  2-DEFINIR LAS CARACTERÍSTICAS PRINCIPALES DE LOS SERVIDORES DE CORREO MICROSOFT EXCHANGE,EXIM,QMAIL Y SENDMAIL, TENIENDO EN CUENTA LOS SIGUIENTES ASPECTOS:
+ Seguridad
+ Rendimiento
+ Sencillez configuración 
+ Interacción con bases de datos
+ Integración con smtp
+ Documentación disponible 
+ Tamaño comunidad
+
+Microsoft Exchange:
+Exchange es un servidor de comunicación basado en el correo electrónico de colaboración empresarial. Las licencias de Exchange se pueden adquirir en Microsoft y sus distribuidores.
+
+Exim/sendmail:
+Hay ya una gran cantidad de programas de transporte de correo para sistemas Unix. Uno de los más conocidos es sendmail, desarrollado por Eric Allman en la Universidad de California, en Berkeley. GNU/Linux también usa Exim, escrito por Philip Hazel de la Universidad de Cambridge.
+Comparado con sendmail, Exim es bastante joven. Para la gran mayoría de los sitios con requerimientos de correo electrónico, sus capacidades son muy parecidas.
+Ambos admiten un conjunto de ficheros de configuración que deben ser adaptados a cada caso particular. Aparte de la información que se necesita para hacer funcionar el subsistema de correo (como puede ser el nombre de la computadora local), hay muchos más parámetros que deben ajustarse.
 
 
 
 
+
+# 3-QUÉ SON LOS WEBMAIL? ENUMERA LOS MÁS CONOCIDOS
+
+Webmail, correo electrónico de sitio web, correo basado en web o correo web, es un servicio que permite acceder a tu cuenta de correo electrónico a través de una página web utilizando un navegador y sin descargar los mensajes al propio ordenador.
+
+Este servicio es muy útil, ya que puedes leer, enviar y organizar tu correo electrónico desde cualquier ordenador, desde cualquier parte del mundo, con conexión a Internet.
+
+La privacidad de los usuarios de webmail se lleva a cabo mediante la utilización de nombres de usuario y contraseña únicos.
 
 
 
